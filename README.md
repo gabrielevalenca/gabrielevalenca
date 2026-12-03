@@ -1,160 +1,89 @@
-# 🌸 Portfólio Pessoal
+# 🌸 Prazer, Gabriele Valença
+### Bem-vindo ao meu GitHub !
+---
+🎓 Estudante de Ciência da Computação
 
-Bem-vindo ao repositório do meu portfólio pessoal!
+🎓 Bacharel em Administração de Empresas
 
-Este projeto foi desenvolvido para apresentar minha trajetória de transição de carreira, meus projetos e minha evolução como estudante de **Ciência da Computação**.
+🔄 Em transição de carreira para a área de tecnologia
+
+💻 Interessada em Desenvolvimento de Software, Desenvolvimento Web e Análise de Sistemas
+
+🌎 Brasil
 
 ---
 
-## 🚀 Acesso ao Projeto
+## 🌱 Atualmente
 
-> O site está disponível através do GitHub Pages:
-
-[🔗 **Portfólio Online**](https://gabrielevalenca.github.io/)
-
-
----
-
-## 📋 Sobre o Projeto
-
-O portfólio foi desenvolvido utilizando tecnologias web fundamentais, sem frameworks, com foco em:
-
-- Estruturação semântica
-- Responsividade
-- Experiência do usuário
-- Organização de projetos
-- Manipulação do DOM
-- Versionamento com Git e GitHub
+- Cursando Ciência da Computação na Cesar School
+- Desenvolvendo projetos acadêmicos, pessoais e profissionais
+- Aprimorando conhecimentos em Python, HTML, CSS e JavaScript
+- Construindo minha presença profissional na área de tecnologia
 
 ---
 
-## 🛠 Tecnologias Utilizadas
+## 🚀 Portfólio
 
-| Categoria | Tecnologias |
-|------------|------------|
-| Front-end | HTML5, CSS3, JavaScript |
-| Versionamento | Git, GitHub |
-| Hospedagem | GitHub Pages |
-| Editor | VS Code |
+Acesse meu portfólio online:
+
+🔗 **Portfólio:**  
+[https://gabrielevalenca.github.io/portfolio/](https://gabrielevalenca.github.io/portfolio/)
 
 ---
 
-## ✨ Funcionalidades
+## 🛠 Tecnologias e Ferramentas
 
-- [x] Página inicial
-- [x] Seção About Me
-- [x] Página de Projetos
-- [x] Página de Contato
-- [x] Dark Mode
-- [x] Responsividade
-- [x] Carrossel de Projetos
-- [x] Páginas individuais para cada projeto
-- [x] Persistência do tema selecionado
-- [x] Galeria de imagens
+- Python
+- JavaScript
+- HTML5
+- CSS3
+
+- Git
+- GitHub
+- VS Code
+- AppSheet
+
+### Estudando
+
+- Estruturas de Dados
+- Programação Orientada a Objetos
+- Desenvolvimento Web
+- Banco de Dados
 
 ---
 
-## 📂 Projetos
+## 📂 Projetos em Destaque
 
 ### 🚚 Sistema de Gestão de Entregas e Assistências
 
-Projeto profissional desenvolvido utilizando **AppSheet** para uma loja de móveis e colchões.
-
-Principais funcionalidades:
-
-- Gestão de entregas
-- Controle de montagens
-- Assistências técnicas
-- Clientes aguardando contato
-- Reposições
-
-✅ Sistema utilizado diariamente pela empresa.
-
----
+Aplicativo desenvolvido em AppSheet para uma empresa do setor de móveis, utilizado diariamente para gerenciamento operacional.
 
 ### 🔐 Cofre Seguro
 
-Sistema acadêmico desenvolvido em **Python** com foco em gerenciamento seguro de credenciais.
-
-Funcionalidades:
-
-- CRUD de credenciais
-- Registro de auditoria
-- Análise de força de senha
-- Relatórios de segurança
-- Gerador de senhas
-
----
+Sistema de gerenciamento de credenciais desenvolvido em Python com foco em segurança e auditoria.
 
 ### 🎮 O Enigma do Livro Perdido
 
-Jogo acadêmico de investigação desenvolvido utilizando **Bitsy Tuxedo**.
-
-O jogador deve explorar cenários, coletar pistas e solucionar o desaparecimento de um livro em uma biblioteca universitária.
-
----
+Jogo de investigação desenvolvido utilizando Bitsy Tuxedo.
 
 ### 🌐 Portfólio Pessoal
 
-Projeto desenvolvido para documentar e apresentar minha evolução como desenvolvedora.
+Site desenvolvido em HTML, CSS e JavaScript para apresentação dos meus projetos e evolução profissional.
 
 ---
 
-## 📚 Aprendizados
+## 📈 Objetivos
 
-Durante o desenvolvimento deste projeto pude aprofundar conhecimentos em:
-
-- HTML5
-- CSS3
-- JavaScript
-- Responsividade
-- Organização de projetos Front-end
-- Manipulação do DOM
-- Git e GitHub
-
----
-
-## 🎯 Objetivos
-
-Este projeto busca:
-
-1. Construir minha presença online como desenvolvedora.
-2. Centralizar meus projetos acadêmicos e profissionais.
-3. Compartilhar minha evolução na área de tecnologia.
-4. Desenvolver continuamente minhas habilidades.
-
----
-
-## 🔄 Status
-
-```text
-Em evolução contínua 🚀
-```
-
-Novos projetos e funcionalidades serão adicionados ao longo da minha jornada de aprendizado.
-
----
-
-## 👩‍💻 Autora
-
-**Gabriele Valença**
-
-Estudante de Ciência da Computação.
-
-Em transição de carreira para a área de tecnologia, com interesse em:
-
-- Desenvolvimento de Software
-- Análise de Sistemas
-- Resolução de Problemas através da Tecnologia
+Meu objetivo é construir uma carreira na área de tecnologia através do aprendizado contínuo e da criação de soluções que resolvam problemas reais.
 
 ---
 
 ## 📫 Contato
 
-- GitHub: [@gabrielevalenca](https://github.com/gabrielevalenca)
-- LinkedIn: [Gabriele Valença](https://www.linkedin.com/in/gabrielevalenca/)
+- GitHub: [github.com/gabrielevalenca](https://github.com/gabrielevalenca)
+- LinkedIn:  [linkedin.com/in/gabrielevalenca](https://linkedin.com/in/gabrielevalenca)
 - E-mail: gabrielevalenca0@gmail.com
 
 ---
 
-⭐ Obrigada por visitar meu portfólio!
+⭐ Obrigada por visitar meu perfil!
