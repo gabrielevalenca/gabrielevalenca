@@ -24,28 +24,35 @@
     <!-- ===== HEADER ===== -->
     <header>
 
-        <div class="theme-buttons">
+<div class="theme-buttons">
 
-            <button id="light-mode"
-                    aria-label="Ativar modo claro"
-                    type="button">
-                ☀️
-            </button>
+    <button
+        id="light-mode"
+        class="theme-button"
+        aria-label="Modo Claro">
 
-            <button id="dark-mode"
-                    aria-label="Ativar modo escuro"
-                    type="button">
-                🌙
-            </button>
+        ☀️
 
-        </div>
+    </button>
+
+    <button
+        id="dark-mode"
+        class="theme-button"
+        aria-label="Modo Escuro">
+
+        🌙
+
+    </button>
+
+</div>
+
 
         <nav aria-label="Menu principal">
 
             <ul>
 
                 <li>
-                    <a href="index.html">Home</a>
+                    <a href="index.html" class="active">Home</a>
                 </li>
 
                 <li>
@@ -69,35 +76,62 @@
     <!-- ===== CONTEÚDO PRINCIPAL ===== -->
     <main>
 
-        <!-- ===== HERO ===== -->
-        <section id="home">
+<!-- ===== HERO ===== -->
+<section id="home">
 
-            <h1>Gabriele Valença</h1>
+    <img
+        src="assets/images/profile.jpg"
+        alt="Foto de Gabriele Valença"
+        class="profile-image">
 
-            <ul class="skills">
+    <h1>Gabriele Valença</h1>
 
-                <li>Python</li>
+    <p class="hero-subtitle">
 
-                <li>HTML</li>
+        💻 Ciência da Computação • Transição de Carreira para Tecnologia
 
-                <li>CSS</li>
+        <br>
 
-                <li>JavaScript</li>
+        📊 Formação em Administração de Empresas
 
-                <li>Arduino</li>
+        <br>
 
-            </ul>
+        ☕ Amante de café e apaixonada por resolver problemas
 
-        </section>
+    </p>
 
+    <ul class="skills">
+
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Arduino</li>
+
+    </ul>
+
+</section>
         <!-- ===== ABOUT ME ===== -->
-        <section id="about">
+        <section id="about" class="section-card">
 
             <h2>About Me</h2>
 
             <p>
-                Olá! Sou estudante de Ciência da Computação e apaixonada
-                por tecnologia, programação e desenvolvimento de software.
+                Olá! Sou estudante de Ciência da Computação e atualmente em transição
+                de carreira para a área de tecnologia.
+                Sou formada em Administração de Empresas e adoro aprender coisas novas, 
+                resolver problemas e transformar ideias em projetos.
+                <br><br>
+                Você sempre vai me ver com uma xícara de café ☕ por perto e, quando não 
+                estou estudando ou programando, provavelmente estou 
+                praticando esportes como tênis, beach tennis e vôlei, ou testando
+                algum hobby novo.
+                Também amo passar o tempo com minha duplinha de shih tzus, Jake e Luli 🐶.
+                <br><br>
+                Estou construindo minha experiência por meio de projetos acadêmicos e 
+                pessoais, explorando desenvolvimento de software, desenvolvimento web e 
+                novas tecnologias, sempre buscando aprender um pouco mais a cada desafio.
+
             </p>
 
             <p>
@@ -109,7 +143,7 @@
         </section>
 
         <!-- ===== PROJECTS ===== -->
-        <section id="projects">
+        <section id="projects" class="section-card">
 
             <h2>Projects</h2>
 
@@ -139,23 +173,10 @@
 
     </main>
 
-    <!-- ===== FOOTER ===== -->
-    <footer id="contact">
-
-        <h2>Contact Me</h2>
-
-        <div id="contact-container">
-
-            <!-- Informações geradas pelo contact.js -->
-
-        </div>
-
-    </footer>
 
     <!-- ===== JAVASCRIPT ===== -->
     <script src="js/theme.js"></script>
     <script src="js/projects.js"></script>
-    <script src="js/contact.js"></script>
 
 </body>
 
